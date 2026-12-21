@@ -1,0 +1,442 @@
+/* Universal Reset */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #222222;
+    line-height: 1.6;
+}
+
+/* Smooth Scrolling */
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Header Styling */
+
+.header {
+    background-color: #123456;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* Logo Styling */
+
+.logo {
+    color: #ffffff;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+/* Navigation Styling */
+
+.navbar a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+
+/* Navigation Hover */
+
+.navbar a:hover {
+    color: #90ee90;
+}
+
+/* Hero Section */
+
+.hero {
+    min-height: 500px;
+    background-color: #eaf4f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+
+}
+
+/* Hero Content */
+
+.hero-content {
+    max-width: 750px;
+}
+
+/* Hero Heading */
+
+.hero h1 {
+    color: #123456;
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+/* Hero Paragraph */
+
+.hero p {
+    color: #333333;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+/* Hero Button */
+
+.hero-button {
+    display: inline-block;
+    background-color: #90ee90;
+    color: #123456;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+/* Hero Button Hover */
+
+.hero-button:hover {
+    background-color: #65cc65;
+}
+
+/* About Section */
+
+.about {
+    padding: 80px 40px;
+    background-color: #ffffff;
+    text-align: center;
+}
+
+/* Section Heading */
+
+.section-heading {
+    color: #123456;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+/* About Content */
+
+.about-content {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* About Text */
+
+.about-text h3 {
+    color: #123456;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.about-text p {
+    color: #555555;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+/* Services Section */
+
+.services {
+    padding: 80px 40px;
+    background-color: #f4f8fb;
+    text-align: center;
+}
+
+.section-description {
+    color: #555555;
+    font-size: 16px;
+    margin-bottom: 40px;
+}
+
+/* Services Container */
+
+.services-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* Service Cards */
+
+.service-card {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    border: 1px solid #e0e0e0;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+/* Service Card Heading */
+
+.service-card h3 {
+    color: #123456;
+    margin-bottom: 15px;
+}
+
+/* Service Card Paragraph */
+
+.service-card p {
+    color: #555555;
+}
+
+/* Service Card Hover */
+
+.service-card:hover {
+    transform: translateY(-8px);
+    border-color: #90ee90;
+}
+
+/* Why Choose Us Section */
+
+.why-us {
+    padding: 80px 40px;
+    background-color: #ffffff;
+    text-align: center;
+}
+
+/* Why Us Container */
+
+.why-us-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* Why Us Cards */
+
+.why-us-card {
+    background-color: #f4f8fb;
+    padding: 30px;
+    border-radius: 8px;
+    border: 1px solid #e0e0e0;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+/* Why Us Card Heading */
+
+.why-us-card h3 {
+    color: #123456;
+    margin-bottom: 15px;
+}
+
+/* Why Us Card Paragraph */
+
+.why-us-card p {
+    color: #555555;
+}
+
+/* Why Us Card Hover */
+
+.why-us-card:hover {
+    transform: translateY(-8px);
+    border-color: #90ee90;
+}
+
+/* Gallery Section */
+
+.gallery {
+    padding: 80px 40px;
+    background-color: #f4f8fb;
+    text-align: center;
+}
+
+/* Gallery Container */
+
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* Gallery Items */
+
+.gallery-item {
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+/* Gallery Images */
+
+.gallery-item img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+/* Gallery Hover */
+
+.gallery-item:hover img {
+    transform: scale(1.08);
+}
+
+/* Contact Section */
+
+.contact {
+    padding: 80px 40px;
+    background-color: #ffffff;
+    text-align: center;
+}
+
+/* Contact Container */
+
+.contact-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Contact Cards */
+
+.contact-card {
+    background-color: #f4f8fb;
+    padding: 30px 20px;
+    border-radius: 8px;
+    border: 1px solid #e0e0e0;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+/* Contact Card Heading */
+
+.contact-card h3 {
+    color: #123456;
+    margin-bottom: 15px;
+}
+
+/* Contact Card Paragraph */
+
+.contact-card p {
+    color: #555555;
+}
+
+/* Contact Card Hover */
+
+.contact-card:hover {
+    transform: translateY(-8px);
+    border-color: #90ee90;
+}
+
+/* Footer Styling */
+
+.footer {
+    background-color: #123456;
+    color: #ffffff;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+/* Footer Heading */
+
+.footer h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+/* Footer Paragraphs */
+
+.footer p {
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+/* Footer Copyright */
+
+.footer p:last-child {
+    color: #90ee90;
+}
+
+
+.whatsapp-button {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background-color: #25d366;
+    color: #ffffff;
+    padding: 14px 20px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    z-index: 1000;
+    transition: transform 0.3s ease;
+}
+
+.whatsapp-button:hover {
+    transform: scale(1.08);
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    .header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px;
+    }
+
+    .navbar {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .navbar a {
+        margin-left: 0;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .about,
+    .services,
+    .why-us,
+    .gallery,
+    .contact {
+        padding: 60px 20px;
+    }
+
+    .services-container,
+    .why-us-container,
+    .gallery-container,
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-item img {
+        height: 240px;
+    }
+
+    .whatsapp-button {
+    bottom: 15px;
+    left: 15px;
+    right: auto;
+    padding: 12px 18px;
+    font-size: 14px;
+}
+}
